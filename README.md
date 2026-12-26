@@ -44,14 +44,18 @@ Agents got the price right in all 21 runs where they opened the tab and in none 
 
 **Can we spot negative electricity prices two days in advance?** I analyzed 922 days of wholesale price data and validated the forecasting models for our team, which won the **Excellence Award (우수상)** at the 2026 Jeju AX Hackathon.
 
-![Jeju Green Hour historical replay. The forecast score for May 18 rises from 36% to 61%, crossing the 60% threshold. Prices later turn negative in 7 of 12 intervals.](assets/jeju-green-hour.gif)
+![May 17 and May 18 had 120 and 105 minutes of negative prices. The noon model flagged May 17 only.](projects/jeju-green-hour/two-days.svg)
 
-In this historical replay, the May 16 forecast flagged May 18. Two days later, prices were negative for **105 minutes** between 11 am and 2 pm.
+The noon model flagged 47 days in a 345-day historical evaluation. **39 alerts were right, 8 were false alarms, and 17 Green Days went undetected.**
+
+[Read the analysis](projects/jeju-green-hour/README.md) · [Compare two days in May](projects/jeju-green-hour/README.md#two-days-in-may) · [Check the math](projects/jeju-green-hour/README.md#check-the-math)
 
 <details>
-<summary>What counts as a Green Day?</summary>
+<summary>Watch a separate demo with four forecast updates per day</summary>
 
-We counted 15-minute intervals when the wholesale price fell below zero. A day qualified if at least four of the twelve midday intervals met that condition. Those intervals could be spread across the three hours.
+This historical replay uses a different model and a 60% cutoff. It flagged May 18, when prices were negative for 105 minutes between 11 am and 2 pm. The noon model in the report missed that day.
+
+![Historical replay with four daily updates. The score for May 18 crosses the demo cutoff.](assets/jeju-green-hour.gif)
 
 </details>
 
