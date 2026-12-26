@@ -1,6 +1,8 @@
 # Taewoo Kang · 강태우
 
-I use natural language processing and data analysis to build and test software. Here are four examples.
+I build tools for sellers and run experiments to understand how AI agents and forecasting models behave in practice.
+
+**[Live demo ↗](https://taewoo1.github.io/popup-inventory-demo/)** · Sell the last keyring in Popup Inventory, restock it, then retry the sale.
 
 [Reviewnary](#user-content-reviewnary) · [AgentReadable](#user-content-agentreadable) · [Jeju Green Hour](#user-content-jeju-green-hour) · [Popup Inventory](#user-content-popup-inventory) · [LinkedIn](https://www.linkedin.com/in/taewoo-517b27350/)
 
