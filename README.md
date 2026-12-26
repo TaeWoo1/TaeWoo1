@@ -63,17 +63,12 @@ This historical replay uses a different model and a 60% cutoff. It flagged May 1
 
 ## Popup Inventory
 
-I built a local prototype so visitors could check whether a limited-edition keyring was still available at their nearest pop-up store.
+I built a local prototype that lets visitors check whether a limited-edition keyring is still in stock at the Seoul and Busan pop-ups.
 
 ![Visual replay of a local inventory test. Seoul starts with one keyring, sells out, then receives three. Busan keeps two throughout.](assets/popup-inventory.gif)
 
-This demo visualizes responses from the local API using synthetic data. I sold the last keyring in Seoul, then added three. **Busan stayed at two** throughout the test.
+I sold the last keyring in Seoul, restocked three, then sent the original sale again. **Seoul still had three. Busan kept both of its keyrings.** The animation shows local API responses with synthetic data.
 
-<details>
-<summary>What happens if the same sale arrives twice?</summary>
-
-I sent the same sale ID twice. The second request returned `replayed: true` and left the count unchanged. A new sale while Seoul was sold out returned `409 Conflict`. Retrying the same restock event also left the count unchanged.
-
-</details>
+[See the visitor screens](projects/popup-inventory/README.md#what-visitors-see) · [Try the six events](projects/popup-inventory/README.md#try-the-six-events) · [Run the tests](projects/popup-inventory/README.md#run-the-tests)
 
 `Node.js` `HTTP` `Idempotency`
