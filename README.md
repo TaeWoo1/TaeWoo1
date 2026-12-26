@@ -32,9 +32,9 @@ After the seller approved a draft, I verified that Reviewnary could retrieve the
 On replicas of the same pricing page, agents answered correctly in **21 of 33** graded runs with tabs and **20 of 20** with both prices visible, an FAQ, and structured data.
 
 <details>
-<summary>What happened when agents skipped the tab?</summary>
+<summary>Did the agents open the On-demand tab?</summary>
 
-On the tabbed page, agents got the price right in 21 of 23 runs when they opened the on-demand tab. They missed it in all 10 runs when they skipped it. All 10 came from the same model. I excluded seven runs with browser or infrastructure failures.
+Agents got the price right in all 21 runs where they opened the tab and in none of the 12 where they didn’t. In 10 runs, gpt-oss never clicked. In the other two, Qwen tried to click a price row and timed out. I excluded seven runs with browser or infrastructure failures on the tabbed page.
 
 </details>
 
