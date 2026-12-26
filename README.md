@@ -38,7 +38,7 @@ Agents got the price right in all 21 runs where they opened the tab and in none 
 
 </details>
 
-`Python` `Chromium` `Daytona` `Nosana`
+`Python` `Chromium` `Daytona` `Nosana` · [See the experiment](projects/agentreadable/README.md) · [Check the results](projects/agentreadable/README.md#check-the-results)
 
 ## Jeju Green Hour
 
