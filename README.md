@@ -17,11 +17,11 @@ For Coupang reviews, sellers can record what to do next. For Cafe24 questions, A
 
 After the seller approved a draft, I verified that Reviewnary could retrieve the published reply from Cafe24 and match it to the approved text. The walkthrough above uses demo data.
 
-[See the verification notes](https://github.com/TaeWoo1/reviewnary#what-is-actually-proven)
+[What I verified](projects/reviewnary/README.md#what-i-verified)
 
 </details>
 
-`React` `TypeScript` `Spring Boot` `PostgreSQL` · [Code](https://github.com/TaeWoo1/reviewnary) · [Full product screens](https://github.com/TaeWoo1/reviewnary#product-flow)
+`React` `TypeScript` `Spring Boot` `PostgreSQL` · [Product walkthrough](projects/reviewnary/README.md) · [Run the example](projects/reviewnary/README.md#run-the-example)
 
 ## AgentReadable
 
