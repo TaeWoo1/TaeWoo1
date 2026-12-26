@@ -1,8 +1,8 @@
 # Taewoo Kang · 강태우
 
-I build AI tools for online sellers and test how well AI agents read the web. My background is in natural language processing and data analysis.
+I use natural language processing and data analysis to build and test software. Here are four examples.
 
-[Reviewnary](#reviewnary) · [AgentReadable](#agentreadable) · [Jeju Green Hour](#jeju-green-hour) · [Popup Inventory](#popup-inventory) · [LinkedIn](https://www.linkedin.com/in/taewoo-517b27350/)
+[Reviewnary](#user-content-reviewnary) · [AgentReadable](#user-content-agentreadable) · [Jeju Green Hour](#user-content-jeju-green-hour) · [Popup Inventory](#user-content-popup-inventory) · [LinkedIn](https://www.linkedin.com/in/taewoo-517b27350/)
 
 ## Reviewnary
 
@@ -13,15 +13,17 @@ I founded **Reviewnary** so sellers could see who’s been waiting longest acros
 For Coupang reviews, sellers can record what to do next. For Cafe24 questions, AI drafts a reply from product details and store policies. The seller approves it before it goes out.
 
 <details>
-<summary>How I checked a live Cafe24 reply</summary>
+<summary>How I verified a published Cafe24 reply</summary>
 
 After the seller approved a draft, I verified that Reviewnary could retrieve the published reply from Cafe24 and match it to the approved text. The walkthrough above uses demo data.
 
-[What I verified](projects/reviewnary/README.md#what-i-verified)
+[What I verified](https://github.com/TaeWoo1/reviewnary-showcase#what-i-verified)
 
 </details>
 
-`React` `TypeScript` `Spring Boot` `PostgreSQL` · [Product walkthrough](projects/reviewnary/README.md) · [Run the example](projects/reviewnary/README.md#run-the-example)
+[Product walkthrough](https://github.com/TaeWoo1/reviewnary-showcase) · [Run the example](https://github.com/TaeWoo1/reviewnary-showcase#run-the-example)
+
+`React` `TypeScript` `Spring Boot` `PostgreSQL`
 
 ## AgentReadable
 
@@ -38,17 +40,19 @@ Agents got the price right in all 21 runs where they opened the tab and in none 
 
 </details>
 
-`Python` `Chromium` `Daytona` `Nosana` · [See the experiment](projects/agentreadable/README.md) · [Check the results](projects/agentreadable/README.md#check-the-results)
+[See the experiment](https://github.com/TaeWoo1/agentreadable) · [Check the results](https://github.com/TaeWoo1/agentreadable#check-the-results)
+
+`Python` `Chromium` `Daytona` `Nosana`
 
 ## Jeju Green Hour
 
 **Can we spot negative electricity prices two days in advance?** I analyzed 922 days of wholesale price data and validated the forecasting models for our team, which won the **Excellence Award (우수상)** at the 2026 Jeju AX Hackathon.
 
-![May 17 and May 18 had 120 and 105 minutes of negative prices. The noon model flagged May 17 only.](projects/jeju-green-hour/two-days.svg)
+![May 17 and May 18 had 120 and 105 minutes of negative prices. The noon model flagged May 17 only.](assets/two-days.svg)
 
 The noon model flagged 47 days in a 345-day historical evaluation. **39 alerts were right, 8 were false alarms, and 17 Green Days went undetected.**
 
-[Read the analysis](projects/jeju-green-hour/README.md) · [Compare two days in May](projects/jeju-green-hour/README.md#two-days-in-may) · [Check the math](projects/jeju-green-hour/README.md#check-the-math)
+[Read the analysis](https://github.com/TaeWoo1/jeju-green-hour) · [Compare two days in May](https://github.com/TaeWoo1/jeju-green-hour#two-days-in-may) · [Check the math](https://github.com/TaeWoo1/jeju-green-hour#check-the-math)
 
 <details>
 <summary>Watch a separate demo with four forecast updates per day</summary>
@@ -69,6 +73,6 @@ I built a local prototype that lets visitors check whether a limited-edition key
 
 I sold the last keyring in Seoul, restocked three, then sent the original sale again. **Seoul still had three. Busan kept both of its keyrings.** The animation shows local API responses with synthetic data.
 
-[See the visitor screens](projects/popup-inventory/README.md#what-visitors-see) · [Try the six events](projects/popup-inventory/README.md#try-the-six-events) · [Run the tests](projects/popup-inventory/README.md#run-the-tests)
+[See the visitor screens](https://github.com/TaeWoo1/popup-inventory-demo#what-visitors-see) · **[Try the interactive demo](https://taewoo1.github.io/popup-inventory-demo/)** · [Run the tests](https://github.com/TaeWoo1/popup-inventory-demo#run-the-tests)
 
 `Node.js` `HTTP` `Idempotency`
